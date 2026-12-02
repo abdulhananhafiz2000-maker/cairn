@@ -1,0 +1,8 @@
+{
+  "name": "Linden & Stem",
+  "description": "Boutique dried-flower arrangements, sculptural ceramics, and thoughtful home styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
